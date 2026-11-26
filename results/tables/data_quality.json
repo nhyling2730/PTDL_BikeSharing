@@ -1,0 +1,27 @@
+{
+  "rows_before": 731,
+  "rows_after": 731,
+  "removed": 0,
+  "missing_before": {
+    "instant": 0,
+    "dteday": 0,
+    "season": 0,
+    "yr": 0,
+    "mnth": 0,
+    "holiday": 0,
+    "weekday": 0,
+    "workingday": 0,
+    "weathersit": 0,
+    "temp": 0,
+    "atemp": 0,
+    "hum": 0,
+    "windspeed": 0,
+    "casual": 0,
+    "registered": 0,
+    "cnt": 0
+  },
+  "duplicates_by_date_before": 0,
+  "date_min": "2011-01-01",
+  "date_max": "2012-12-31",
+  "no_leakage_verified": true
+}
